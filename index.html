@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Строительная компания «Опора»: дома, ремонт, фасады, онлайн-смета">
+  <title>Главная — Опора</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Golos+Text:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="#home"><i class="mark"></i>Опора</a>
+      <nav id="nav" aria-label="Основное меню">
+        <a href="#home" data-link="home">Главная</a>
+        <a href="#services" data-link="services">Услуги</a>
+        <a href="#portfolio" data-link="portfolio">Портфолио</a>
+        <a href="#about" data-link="about">О нас</a>
+        <a href="#estimate" data-link="estimate">Смета</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ГЛАВНАЯ -->
+    <section class="page" data-page="home">
+      <div class="wrap">
+        <div class="hero">
+          <div class="hero-copy">
+            <h1>Строим дома, которые стоят десятилетиями</h1>
+            <p class="lead">Возводим частные дома, ремонтируем квартиры и офисы. Цену и сроки фиксируем в договоре, а ход работ показываем каждую неделю.</p>
+            <div class="acts">
+              <a class="btn" href="#estimate">Рассчитать смету</a>
+              <a class="btn ghost" href="#portfolio">Смотреть работы</a>
+            </div>
+          </div>
+          <div class="blueprint" aria-hidden="true">
+            <svg viewBox="0 0 440 320" fill="none" stroke-width="2.5">
+              <path class="draw" pathLength="1" style="--d:.2s" d="M20 280H420"/>
+              <path class="draw" pathLength="1" style="--d:.5s" d="M90 280V160L220 70L350 160V280"/>
+              <rect class="glow" style="--d:2.1s" x="115" y="175" width="44" height="44"/>
+              <rect class="glow" style="--d:2.2s" x="281" y="175" width="44" height="44"/>
+              <rect class="draw" pathLength="1" style="--d:1.3s" x="190" y="205" width="60" height="75"/>
+              <path class="draw roof" pathLength="1" style="--d:1.1s" d="M70 170L220 55L370 170"/>
+              <path class="draw crane" pathLength="1" style="--d:1.6s" d="M395 280V35M340 35H435M395 35L415 18M395 35L375 18M350 35V92"/>
+              <path class="draw dim" pathLength="1" style="--d:2s" d="M90 303H350M90 296V310M350 296V310"/>
+              <text class="late" x="220" y="298" font-size="13" text-anchor="middle">12,0 м</text>
+            </svg>
+          </div>
+        </div>
+        <div class="facts">
+          <div><b>14 лет</b><span>на рынке, 180+ сданных объектов</span></div>
+          <div><b>5 лет</b><span>гарантии на конструктив</span></div>
+          <div><b>0 доплат</b><span>цена в договоре не меняется</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- УСЛУГИ -->
+    <section class="page" data-page="services">
+      <div class="wrap">
+        <h2>Услуги</h2>
+        <p class="lead">Берём объект целиком или отдельным этапом. Стоимость ориентировочная, точную называем после выезда инженера.</p>
+        <div class="grid">
+          <article class="box"><span class="ico">🏠</span><h3>Строительство домов</h3><p>От фундамента до отделки: кирпич, газоблок, каркас.</p><b class="price">от 380 $/м²</b></article>
+          <article class="box"><span class="ico">🔨</span><h3>Капитальный ремонт</h3><p>Перепланировка, инженерные сети, чистовая отделка.</p><b class="price">от 140 $/м²</b></article>
+          <article class="box"><span class="ico">🎨</span><h3>Косметический ремонт</h3><p>Стены, полы, потолки без переделки коммуникаций.</p><b class="price">от 60 $/м²</b></article>
+          <article class="box"><span class="ico">🧱</span><h3>Фундаменты</h3><p>Ленточные, плитные, свайные. Расчёт включён.</p><b class="price">от 80 $/м²</b></article>
+          <article class="box"><span class="ico">🏗️</span><h3>Кровля</h3><p>Монтаж и замена: металлочерепица, фальц, мягкая кровля.</p><b class="price">от 35 $/м²</b></article>
+          <article class="box"><span class="ico">🏢</span><h3>Фасады</h3><p>Утепление, штукатурка, вентилируемые фасады.</p><b class="price">от 45 $/м²</b></article>
+        </div>
+        <p class="more"><a class="btn" href="#estimate">Посчитать свой проект</a></p>
+      </div>
+    </section>
+
+    <!-- ПОРТФОЛИО -->
+    <section class="page" data-page="portfolio">
+      <div class="wrap">
+        <h2>Выполненные работы</h2>
+        <p class="lead">Несколько недавних объектов. Контакты заказчиков для отзывов — по запросу.</p>
+        <div class="filters" id="filters" role="group" aria-label="Фильтр по типу работ"></div>
+        <div class="grid" id="projects"></div>
+      </div>
+    </section>
+
+    <!-- О НАС -->
+    <section class="page" data-page="about">
+      <div class="wrap">
+        <h2>О нас</h2>
+        <div class="two">
+          <div>
+            <p class="lead">«Опора» — это 42 штатных специалиста: прорабы, каменщики, электрики и инженеры. Субподрядчиков привлекаем только на узкие задачи и сами отвечаем за их работу.</p>
+            <p class="lead">За каждым объектом закреплён один прораб. Он на связи и раз в неделю присылает фотоотчёт с остатком по смете.</p>
+            <div class="box"><h3>Лицензии и гарантия</h3><p>Членство в СРО, страхование ответственности, письменная гарантия 5 лет на несущие конструкции и 2 года на отделку.</p></div>
+          </div>
+          <div>
+            <h3>Как мы работаем</h3>
+            <ol class="steps">
+              <li><b>Выезд и замеры</b>Инженер приезжает бесплатно и фиксирует задачу.</li>
+              <li><b>Смета и договор</b>Цена и сроки по этапам вписаны в договор.</li>
+              <li><b>Работы</b>Еженедельный фотоотчёт, оплата по принятым этапам.</li>
+              <li><b>Сдача и гарантия</b>Акт, исполнительная документация, гарантия.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- СМЕТА -->
+    <section class="page" data-page="estimate">
+      <div class="wrap">
+        <h2>Предварительная смета</h2>
+        <p class="lead">Выберите вид работ и площадь — получите диапазон стоимости и срок. Это ориентир: точный расчёт сделаем после замеров.</p>
+        <div class="calc">
+          <form class="box" id="calcForm" novalidate>
+            <label for="type">Вид работ</label>
+            <select id="type"></select>
+
+            <label for="area">Площадь, м²</label>
+            <input id="area" type="number" min="10" max="2000" value="120" inputmode="numeric">
+            <small class="error" id="areaError">Введите площадь от 10 до 2000 м²</small>
+
+            <label for="level">Уровень отделки и материалов</label>
+            <select id="level">
+              <option value="1">Стандарт</option>
+              <option value="1.25">Комфорт</option>
+              <option value="1.6">Премиум</option>
+            </select>
+
+            <fieldset>
+              <legend>Дополнительно</legend>
+              <label class="chk"><input type="checkbox" class="extra" value="0.05"> Дизайн-проект (+5%)</label>
+              <label class="chk"><input type="checkbox" class="extra" value="0.02"> Вывоз строительного мусора (+2%)</label>
+              <label class="chk"><input type="checkbox" class="extra" value="0.04"> Закупка и доставка материалов (+4%)</label>
+            </fieldset>
+          </form>
+
+          <aside class="result" aria-live="polite">
+            <p>Ориентировочная стоимость</p>
+            <div class="sum" id="sum">—</div>
+            <p id="time"></p>
+            <hr>
+            <p>Отправить расчёт инженеру:</p>
+            <input id="nm" type="text" placeholder="Ваше имя" aria-label="Имя">
+            <input id="ph" type="tel" placeholder="Телефон" aria-label="Телефон">
+            <button class="btn" id="send" type="button">Получить точный расчёт</button>
+            <p class="ok" id="ok" role="status"></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <span>© <span id="year">2026</span> «Опора». Строительство и ремонт.</span>
+      <span>+996 000 000 000 · info@opora.example</span>
+    </div>
+  </footer>
+
+  <!-- Занавес для перехода между страницами -->
+  <div class="curtain" id="curtain" aria-hidden="true">
+    <i></i>
+    <i><span class="curtain-title" id="curtainTitle"></span></i>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
